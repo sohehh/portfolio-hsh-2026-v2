@@ -1,0 +1,157 @@
+@charset "UTF-8";
+
+.hidden {
+  overflow: hidden !important;
+  touch-action: none;
+}
+
+/* Image zoom modal */
+.img-zoomIn {
+  cursor: zoom-in;
+}
+
+.modal-overlay--image {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  padding: 30px;
+  background-color: rgba(0, 0, 0, 0.86);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: modalFadeIn 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.modal-overlay--image .modal {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+}
+
+.modal-overlay--image .modal__img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  border: 1px solid var(--border-white-01);
+  animation: modalScaleIn 0.24s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes modalScaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.modal-overlay--image .modal__close {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 12px 18px;
+  color: var(--dark-01);
+  font-size: 15px;
+  font-weight: 700;
+  background-color: var(--white-01);
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.modal-overlay--image .modal__close:hover,
+.modal-overlay--image .modal__close:focus-visible {
+  background-color: var(--neon-01);
+  outline: none;
+}
+
+/* Typing cursor */
+.typing-cursor {
+  display: inline-block;
+  width: 0.08em;
+  min-width: 3px;
+  height: 0.85em;
+  margin-left: 0.08em;
+  vertical-align: -0.06em;
+  background: var(--neon-01);
+  animation: cursorBlink 0.9s steps(1, end) infinite;
+}
+
+.typing-cursor--sub {
+  width: 2px;
+  min-width: 2px;
+  height: 0.9em;
+  vertical-align: -0.1em;
+}
+
+@keyframes cursorBlink {
+  0%,
+  50% {
+    opacity: 1;
+  }
+  50.01%,
+  100% {
+    opacity: 0;
+  }
+}
+
+/* Reusable hover lift & magnetic button helpers */
+.hover-lift {
+  transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.25s ease,
+    box-shadow 0.28s ease,
+    background-color 0.22s ease,
+    color 0.22s ease;
+  will-change: transform;
+}
+
+.hover-lift:hover,
+.hover-lift:focus-visible {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.45);
+}
+
+.magnetic-wrap {
+  display: inline-flex;
+  will-change: transform;
+}
+
+.mask-reveal {
+  will-change: clip-path, transform, opacity;
+}
+
+@media (max-width: 768px) {
+  .modal-overlay--image {
+    padding: 15px;
+  }
+  .modal-overlay--image .modal__close {
+    top: 10px;
+    right: 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .typing-cursor {
+    animation: none;
+    opacity: 0;
+  }
+  .hover-lift:hover,
+  .hover-lift:focus-visible {
+    transform: none;
+  }
+}

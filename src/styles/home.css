@@ -1,0 +1,645 @@
+.wrap {
+  background-color: black;
+}
+
+.hero {
+  height: 100vh;
+  height: 100dvh;
+  min-height: 580px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+  background-color: #050505;
+}
+
+.hero__bg {
+  position: absolute;
+  inset: -12% 0;
+  background: url("/img/hero-bg.png") no-repeat center center;
+  background-size: cover;
+  will-change: transform;
+  pointer-events: none;
+}
+
+.hero__scrim {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    circle at 50% 45%,
+    rgba(10, 10, 10, 0.2) 0%,
+    rgba(10, 10, 10, 0.72) 100%
+  );
+  pointer-events: none;
+}
+
+.hero__txt {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  margin-top: -8%;
+  padding: 0 20px;
+}
+
+.hero__title {
+  display: block;
+  min-height: 1.25em;
+  letter-spacing: 0.02em;
+  line-height: 1.15;
+}
+
+.hero__subtitle {
+  display: block;
+  min-height: 1.4em;
+  padding-top: 12px;
+  letter-spacing: 0.02em;
+}
+
+.hero__info {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  z-index: 3;
+  width: 100%;
+  display: flex;
+  background-color: rgba(11, 11, 11, 0.92);
+  backdrop-filter: blur(8px);
+  border-top: 1px solid var(--border-white-01);
+}
+
+.hero__info-item {
+  flex-basis: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+.hero__info-item:first-child {
+  border-right: 1px solid var(--border-white-01);
+}
+
+.hero__info-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: clamp(20px, 2.03vw, 39px) 16px;
+  gap: clamp(20px, 2.34vw, 45px);
+  color: var(--gray-01);
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.hero__info-link:hover,
+.hero__info-link:focus-visible {
+  color: var(--white-01);
+  background-color: rgba(198, 245, 244, 0.05);
+}
+
+.hero__info-link::after {
+  content: "";
+  display: block;
+  background-image: url("/img/ico-arrow--gray.svg");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: 22.4px 22px;
+  width: 22.4px;
+  height: 22px;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.hero__info-link:hover::after {
+  transform: translateX(6px);
+}
+
+/* Marquee Band */
+.skill-marquee {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  background: #0b0b0b;
+  border-bottom: 1px solid var(--border-white-01);
+  padding: 18px 0;
+  user-select: none;
+}
+
+.skill-marquee__track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+}
+
+.skill-marquee__group {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.skill-marquee__item {
+  display: inline-flex;
+  align-items: center;
+  gap: 24px;
+  padding-right: 24px;
+  font-family: "Pretendard Variable", Pretendard, sans-serif;
+  font-size: clamp(13px, 1vw, 17px);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--gray-01);
+  white-space: nowrap;
+}
+
+.skill-marquee__dot {
+  color: var(--neon-01);
+  font-weight: 900;
+}
+
+.main-container {
+  display: flex;
+  flex-direction: column;
+  gap: 160px;
+  background: linear-gradient(180deg, #0a0a0a 40%, #191919 100%);
+}
+
+.content {
+  max-width: 1440px;
+  width: calc(100% - 80px);
+  margin: 0 auto;
+  padding-bottom: 100px;
+}
+
+.content__header {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.content__header-title {
+  font-weight: 800;
+  padding: 26px 0px;
+}
+
+/* About Me Grid */
+.content__body--about {
+  display: grid;
+  grid-template-areas:
+    "info skill"
+    "career career"
+    "qualification qualification"
+    "education education"
+    "stats stats";
+  grid-template-columns: 1fr 1fr;
+}
+
+.content__body--about .content__grid {
+  border: 1px solid var(--border-white-01);
+  padding: clamp(30px, 3.4vw, 50px) clamp(18px, 2.6vw, 38px);
+}
+
+.content__body--about .content__grid--info {
+  grid-area: info;
+  display: flex;
+  gap: 22px;
+  border-left: 0;
+}
+
+.content__body--about .content__grid--info .content__grid-text {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(16px, 1.04vw, 20px);
+}
+
+.content__body--about .content__grid--info .content__grid-img {
+  width: 50%;
+  max-width: 225px;
+  height: auto;
+  object-fit: cover;
+  border: 1px solid var(--border-white-soft);
+}
+
+.content__body--about .content__grid--skill {
+  grid-area: skill;
+  border-left: 0;
+  border-right: 0;
+}
+
+.content__body--about .content__grid--skill .content__grid-list {
+  list-style: decimal-leading-zero;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: clamp(16px, 1.04vw, 20px);
+  padding-left: 38px;
+}
+
+.content__body--about .content__grid--career {
+  grid-area: career;
+  border-top: 0;
+  border-left: 0;
+  border-right: 0;
+}
+
+.content__body--about .content__grid--career .content__grid-date {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: clamp(16px, 1.04vw, 20px);
+  margin-top: clamp(16px, 1.04vw, 20px);
+}
+
+.content__body--about .content__grid--qualification {
+  grid-area: qualification;
+  border-top: 0;
+  border-left: 0;
+  border-right: 0;
+}
+
+.content__body--about .content__grid--qualification .content__grid-date {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: clamp(16px, 1.04vw, 20px);
+  margin-top: clamp(16px, 1.04vw, 20px);
+}
+
+.content__body--about .content__grid--education {
+  grid-area: education;
+  border-top: 0;
+  border-left: 0;
+  border-right: 0;
+}
+
+.content__body--about .content__grid--education .content__grid-date {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: clamp(16px, 1.04vw, 20px);
+  row-gap: clamp(16px, 1.04vw, 20px);
+  margin-top: clamp(16px, 1.04vw, 20px);
+}
+
+/* Count-Up Stats Row inside About */
+.about-stats {
+  grid-area: stats;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-bottom: 1px solid var(--border-white-01);
+}
+
+.about-stats__item {
+  padding: clamp(24px, 2.5vw, 38px) clamp(18px, 2.2vw, 32px);
+  border-left: 1px solid var(--border-white-01);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.about-stats__item:first-child {
+  border-left: 0;
+}
+
+.about-stats__value {
+  display: inline-flex;
+  align-items: baseline;
+  color: var(--neon-01);
+  font-family: "Pretendard Variable", Pretendard, sans-serif;
+  font-size: clamp(30px, 3vw, 52px);
+  font-weight: 900;
+  line-height: 1;
+}
+
+.about-stats__label {
+  color: var(--white-01);
+  font-size: clamp(15px, 1.05vw, 19px);
+  font-weight: 700;
+}
+
+.about-stats__sub {
+  color: var(--gray-01);
+  font-size: clamp(13px, 0.9vw, 15px);
+  line-height: 1.45;
+}
+
+/* Featured Projects */
+.content--portfolioRoutes {
+  padding-top: clamp(40px, 5vw, 90px);
+  padding-bottom: 0;
+}
+
+.portfolio-routes__header {
+  max-width: 820px;
+  margin-bottom: 34px;
+}
+
+.portfolio-routes__header h2 {
+  margin-top: 12px;
+  text-wrap: balance;
+}
+
+.portfolio-routes__projects {
+  border: 1px solid var(--border-white-01);
+}
+
+.portfolio-routes__label {
+  padding: 18px 22px;
+  color: var(--neon-01);
+  border-bottom: 1px solid var(--border-white-01);
+}
+
+.portfolio-routes__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.portfolio-routes__number {
+  display: block;
+  color: var(--neon-01);
+  font-size: clamp(15px, 1vw, 18px);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.portfolio-routes__card {
+  display: flex;
+  flex-direction: column;
+  min-height: 270px;
+  padding: 18px;
+  color: var(--white-01);
+  text-decoration: none;
+  border-left: 1px solid var(--border-white-01);
+}
+
+.portfolio-routes__card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.2 / 1;
+  object-fit: cover;
+  filter: saturate(0.8);
+  transition: filter 0.25s ease, transform 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+  margin-bottom: 18px;
+}
+
+.portfolio-routes__card:hover img {
+  filter: saturate(1.05);
+}
+
+.portfolio-routes__card:first-child {
+  border-left: 0;
+}
+
+.portfolio-routes__card:hover,
+.portfolio-routes__card:focus-visible {
+  color: var(--dark-01);
+  background: var(--neon-01);
+}
+
+.portfolio-routes__card:hover h3,
+.portfolio-routes__card:hover p,
+.portfolio-routes__card:hover .portfolio-routes__number,
+.portfolio-routes__card:hover .portfolio-routes__arrow,
+.portfolio-routes__card:focus-visible h3,
+.portfolio-routes__card:focus-visible p,
+.portfolio-routes__card:focus-visible .portfolio-routes__number,
+.portfolio-routes__card:focus-visible .portfolio-routes__arrow {
+  color: var(--dark-01);
+}
+
+.portfolio-routes__card h3,
+.portfolio-routes__workflow h3 {
+  margin-top: 18px;
+  color: var(--white-01);
+  font-size: clamp(23px, 1.8vw, 34px);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.portfolio-routes__card p,
+.portfolio-routes__workflow p {
+  margin-top: 12px;
+  color: var(--gray-01);
+  font-size: clamp(15px, 1.05vw, 20px);
+  line-height: 1.6;
+}
+
+.portfolio-routes__arrow {
+  display: block;
+  margin-top: auto;
+  padding-top: 30px;
+  color: var(--white-01);
+  font-size: clamp(26px, 2vw, 36px);
+  font-weight: 700;
+  line-height: 1;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.portfolio-routes__card:hover .portfolio-routes__arrow,
+.portfolio-routes__workflow:hover .portfolio-routes__arrow {
+  transform: translateX(6px);
+}
+
+.portfolio-routes__workflow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 0.8fr) auto;
+  align-items: end;
+  gap: 34px;
+  margin-top: 16px;
+  padding: clamp(26px, 3vw, 42px);
+  color: var(--white-01);
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-white-01);
+}
+
+.portfolio-routes__workflow p {
+  max-width: 440px;
+  margin: 0;
+}
+
+.portfolio-routes__workflow .portfolio-routes__arrow {
+  margin: 0;
+  padding: 0;
+}
+
+.portfolio-routes__workflow:hover,
+.portfolio-routes__workflow:focus-visible {
+  color: var(--dark-01);
+  background: var(--neon-01);
+}
+
+.portfolio-routes__workflow:hover h3,
+.portfolio-routes__workflow:hover p,
+.portfolio-routes__workflow:hover .portfolio-routes__number,
+.portfolio-routes__workflow:hover .portfolio-routes__arrow,
+.portfolio-routes__workflow:focus-visible h3,
+.portfolio-routes__workflow:focus-visible p,
+.portfolio-routes__workflow:focus-visible .portfolio-routes__number,
+.portfolio-routes__workflow:focus-visible .portfolio-routes__arrow {
+  color: var(--dark-01);
+}
+
+/* Project Swipers */
+.content__body--project .swiper {
+  margin-left: auto;
+  margin-right: auto;
+  height: clamp(760px, 54vw, 1020px);
+}
+
+.content__body--project .swiper-slide {
+  text-align: center;
+  height: calc((100% - 30px) / 2) !important;
+  border: 1px solid var(--border-white-01);
+  transition: border-color 0.25s ease, transform 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.content__body--project .swiper-slide:hover {
+  border-color: var(--neon-01);
+}
+
+.content__body--project .swiper-slide a {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  height: 100%;
+}
+
+.content__body--project .swiper-port-name {
+  width: 100%;
+  padding: 14px 14px;
+  text-align: left;
+  flex-shrink: 0;
+}
+
+.content__body--project .swiper-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: filter 0.3s ease-in, transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.content__body--project .swiper figure {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+}
+
+.content__body--project .swiper figure:hover .swiper-img {
+  filter: saturate(0%) brightness(30%);
+  transform: scale(1.04);
+}
+
+.content__body--project .swiper figure:hover .swiper-text {
+  left: 50%;
+  top: 50%;
+  opacity: 1;
+}
+
+.content__body--project .swiper-text {
+  width: 100%;
+  padding: 15px;
+  position: absolute;
+  left: 50%;
+  top: 110%;
+  transform: translate(-50%, -50%);
+  transition: all 0.3s ease-in;
+  opacity: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Responsive */
+@media all and (max-width: 1024px) {
+  .content {
+    max-width: none;
+    width: calc(100% - 60px);
+  }
+  .content__body--about {
+    grid-template-areas:
+      "info"
+      "skill"
+      "career"
+      "qualification"
+      "education"
+      "stats";
+    grid-template-columns: 1fr;
+  }
+  .content__body--about .content__grid--info {
+    border-right: 0;
+    flex-direction: row-reverse;
+    justify-content: flex-end;
+  }
+  .content__body--about .content__grid--career .content__grid-date,
+  .content__body--about .content__grid--education .content__grid-date {
+    grid-template-columns: 1fr 2fr;
+  }
+  .about-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .about-stats__item:nth-child(3) {
+    border-left: 0;
+    border-top: 1px solid var(--border-white-01);
+  }
+  .about-stats__item:nth-child(4) {
+    border-top: 1px solid var(--border-white-01);
+  }
+  .portfolio-routes__grid {
+    grid-template-columns: 1fr;
+  }
+  .portfolio-routes__card {
+    min-height: 0;
+    border-top: 1px solid var(--border-white-01);
+    border-left: 0;
+  }
+  .portfolio-routes__card:first-child {
+    border-top: 0;
+  }
+  .portfolio-routes__workflow {
+    grid-template-columns: 1fr auto;
+    gap: 20px;
+  }
+  .portfolio-routes__workflow p {
+    grid-column: 1;
+  }
+}
+
+@media all and (max-width: 768px) {
+  .main-container {
+    gap: 100px;
+  }
+  .content {
+    width: calc(100% - 30px);
+  }
+  .content__header {
+    flex-direction: column;
+    padding-bottom: 30px;
+  }
+  .content__body--about .content__grid--info {
+    flex-direction: column;
+  }
+  .content__body--about .content__grid--info .content__grid-img {
+    width: 100%;
+    max-width: 180px;
+  }
+  .content__body--about .content__grid--skill .content__grid-list {
+    padding-left: 23px;
+  }
+  .content__body--about .content__grid--career .content__grid-date,
+  .content__body--about .content__grid--qualification .content__grid-date,
+  .content__body--about .content__grid--education .content__grid-date {
+    grid-template-rows: auto auto;
+    grid-template-columns: none;
+    row-gap: 5px;
+  }
+  .content__body--about .content__grid--education .content__grid-date p {
+    padding-bottom: 15px;
+  }
+  .portfolio-routes__workflow {
+    grid-template-columns: 1fr;
+  }
+  .portfolio-routes__workflow .portfolio-routes__arrow {
+    padding-top: 10px;
+  }
+  .content__body--project .swiper {
+    height: 680px;
+  }
+}

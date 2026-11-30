@@ -1,0 +1,55 @@
+.swiper-button-group {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.swiper-button-group .swiper-button-prev,
+.swiper-button-group .swiper-button-next {
+  color: white;
+  position: static;
+  inset: auto;
+  margin: auto;
+  width: auto;
+  height: auto;
+  padding: 10px 30px;
+  border: 1px solid var(--border-white-01);
+  background: transparent;
+  cursor: pointer;
+  transition: opacity 0.2s ease, background-color 0.2s ease, color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.swiper-button-group .swiper-button-prev:hover:not(:disabled),
+.swiper-button-group .swiper-button-next:hover:not(:disabled),
+.swiper-button-group .swiper-button-prev:focus-visible:not(:disabled),
+.swiper-button-group .swiper-button-next:focus-visible:not(:disabled) {
+  background-color: var(--neon-01);
+  border-color: var(--neon-01);
+  color: var(--dark-01);
+}
+
+.swiper-button-group .swiper-button-prev:disabled,
+.swiper-button-group .swiper-button-next:disabled {
+  opacity: 0.28;
+  color: var(--gray-01);
+  border-color: rgba(255, 255, 255, 0.28);
+  background: transparent;
+  cursor: not-allowed;
+}
+
+.swiper-button-group .swiper-button-prev::after,
+.swiper-button-group .swiper-button-next::after,
+.swiper-button-group .swiper-navigation-icon {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .swiper-button-group {
+    gap: 12px;
+  }
+  .swiper-button-group .swiper-button-prev,
+  .swiper-button-group .swiper-button-next {
+    padding: 8px 20px;
+  }
+}
