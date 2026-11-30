@@ -15,6 +15,7 @@ import {
   featuredProjects,
   webAppProjects,
   publicProjects,
+  sideProjects,
 } from "../data/portfolioData.js";
 
 function getCarouselNavState(swiper) {
@@ -22,12 +23,18 @@ function getCarouselNavState(swiper) {
   const isBeginning = Boolean(swiper.isBeginning);
   const isEnd = Boolean(swiper.isEnd);
   const isLocked = Boolean(
-    swiper.isLocked || snapCount <= 1 || (isBeginning && isEnd)
+    swiper.isLocked || snapCount <= 1 || (isBeginning && isEnd),
   );
   return { isBeginning, isEnd, isLocked };
 }
 
-function ProjectCarouselSection({ id, sectionClass, title, projects, fillRow }) {
+function ProjectCarouselSection({
+  id,
+  sectionClass,
+  title,
+  projects,
+  fillRow,
+}) {
   const swiperRef = useRef(null);
   const sectionRef = useRef(null);
   const [navState, setNavState] = useState({
@@ -44,13 +51,13 @@ function ProjectCarouselSection({ id, sectionClass, title, projects, fillRow }) 
       prev.isEnd === next.isEnd &&
       prev.isLocked === next.isLocked
         ? prev
-        : next
+        : next,
     );
   }, []);
 
   useEffect(() => {
     const prefersReducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
+      "(prefers-reduced-motion: reduce)",
     ).matches;
     if (prefersReducedMotion) return;
 
@@ -159,10 +166,13 @@ function ProjectCarouselSection({ id, sectionClass, title, projects, fillRow }) 
             },
           }}
         >
+          {/* 프로젝트 slide뿌려지는 영역 */}
           {projects.map((project) => (
             <SwiperSlide key={project.slug} className="hover-lift">
               <Link to={project.to}>
-                <h3 className="swiper-port-name fs-32 fw-800">{project.title}</h3>
+                <h3 className="swiper-port-name fs-32 fw-800">
+                  {project.title}
+                </h3>
                 <figure>
                   <figcaption className="sr-only">{project.caption}</figcaption>
                   <img
@@ -195,7 +205,7 @@ export default function HomePage() {
     document.title = "한소희 포트폴리오";
 
     const prefersReducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
+      "(prefers-reduced-motion: reduce)",
     ).matches;
     if (prefersReducedMotion) return;
 
@@ -267,7 +277,7 @@ export default function HomePage() {
 
       // Featured header slide-up
       const featuredHeader = pageRef.current?.querySelector(
-        ".portfolio-routes__header"
+        ".portfolio-routes__header",
       );
       if (featuredHeader) {
         gsap.from(featuredHeader, {
@@ -285,7 +295,7 @@ export default function HomePage() {
 
       // Featured 3-card Stagger
       const featuredCards = pageRef.current?.querySelectorAll(
-        ".portfolio-routes__card"
+        ".portfolio-routes__card",
       );
       if (featuredCards?.length) {
         gsap.from(featuredCards, {
@@ -305,7 +315,7 @@ export default function HomePage() {
 
       // Publishing workflow banner scroll reveal
       const workflowBanner = pageRef.current?.querySelector(
-        ".portfolio-routes__workflow"
+        ".portfolio-routes__workflow",
       );
       if (workflowBanner) {
         gsap.from(workflowBanner, {
@@ -348,7 +358,9 @@ export default function HomePage() {
                 alt={aboutData.profile.imageAlt}
               />
               <div className="content__grid-text">
-                <span className="gray-01 fs-32 fw-700 ff-pre">{"/* Info */"}</span>
+                <span className="gray-01 fs-32 fw-700 ff-pre">
+                  {"/* Info */"}
+                </span>
                 <h3 className="neon-01 fs-32 fw-600 ff-pre">
                   {aboutData.profile.name}
                 </h3>
@@ -360,7 +372,9 @@ export default function HomePage() {
 
             <div className="content__grid content__grid--skill js-about-block">
               <div className="content__grid-text">
-                <span className="gray-01 fs-32 fw-700 ff-pre">{"/* Skill */"}</span>
+                <span className="gray-01 fs-32 fw-700 ff-pre">
+                  {"/* Skill */"}
+                </span>
                 <ol className="content__grid-list">
                   {aboutData.skills.map((skill, idx) => (
                     <li
@@ -375,7 +389,9 @@ export default function HomePage() {
             </div>
 
             <div className="content__grid content__grid--career js-about-block">
-              <span className="gray-01 fs-32 fw-700 ff-pre">{"/* Career */"}</span>
+              <span className="gray-01 fs-32 fw-700 ff-pre">
+                {"/* Career */"}
+              </span>
               {aboutData.career.map((item, idx) => (
                 <div key={idx} className="content__grid-date">
                   <span className="fs-24 fw-500">{item.period}</span>
@@ -443,7 +459,8 @@ export default function HomePage() {
           <header className="portfolio-routes__header">
             <p className="gray-01 fs-24 fw-700 ff-pre">{"/* Go deeper */"}</p>
             <h2 id="routes-title" className="fs-40 fw-800">
-              대표 프로젝트의 구현 과정과 업무 방식을 확인하세요.
+              회사의 대표 프로젝트부터 AI 활용(바이브코딩) 프로젝트를
+              소개합니다.
             </h2>
           </header>
 
@@ -480,7 +497,7 @@ export default function HomePage() {
               <span className="portfolio-routes__number ff-pre">
                 PUBLISHING WORKFLOW
               </span>
-              <h3>퍼블리싱 업무 방식</h3>
+              <h3>퍼블리싱 업무 과정</h3>
             </div>
             <p>시안 분석부터 파일 전달까지, 작업 기준과 이유를 정리했습니다.</p>
             <span className="portfolio-routes__arrow" aria-hidden="true">
@@ -493,7 +510,7 @@ export default function HomePage() {
         <ProjectCarouselSection
           id="projects"
           sectionClass="content--project"
-          title="< 웹·앱 서비스 구축 프로젝트 />"
+          title="< 회사 | 웹·앱 서비스 프로젝트 />"
           projects={webAppProjects}
           fillRow={false}
         />
@@ -502,8 +519,17 @@ export default function HomePage() {
         <ProjectCarouselSection
           id="public-projects"
           sectionClass="content--project--row"
-          title="< 공공기관 프로젝트 />"
+          title="< 회사 | 공공기관 프로젝트 />"
           projects={publicProjects}
+          fillRow={true}
+        />
+
+        {/* side PROJECTS */}
+        <ProjectCarouselSection
+          id="side-projects"
+          sectionClass="content--project--row"
+          title="< 개인 | AI활용 프로젝트 />"
+          projects={sideProjects}
           fillRow={true}
         />
       </main>

@@ -570,8 +570,7 @@ export const projectDetailsData = {
     sections: [
       {
         number: "01 / DESIGN ANALYSIS & HTML",
-        title:
-          "시안을 먼저 그룹화하고, 그 안의 역할에 맞춰 HTML 구조를 설계합니다.",
+        title: "시안을 먼저 그룹화하고, 그 안의 역할에 맞춰 HTML 구조를 설계",
         lead: "Tailwind·Bootstrap 같은 UI 라이브러리를 사용하지 않고, 전달받은 시안의 레이아웃과 UI를 그대로 구현해야 했습니다. 본격적인 마크업에 앞서 화면을 구성하는 요소를 기능과 역할에 따라 세분화하고, 반복되는 UI는 별도의 블록 단위로 구분했습니다.",
         checklist: [
           {
@@ -627,8 +626,7 @@ export const projectDetailsData = {
       },
       {
         number: "02 / STYLE & CLASS NAME",
-        title:
-          "비슷한 UI는 다시 쓸 수 있도록, 클래스 이름부터 범용적으로 설계합니다.",
+        title: "비슷한 UI는 다시 쓸 수 있도록, 클래스 이름부터 범용적으로 설계",
         detailCards: [
           {
             title: "CSS 재사용",
@@ -657,7 +655,7 @@ export const projectDetailsData = {
       },
       {
         number: "03 / INTERACTION",
-        title: "JS 인터렉션 코드는 기능단위로 파일을 생성하여 관리합니다.",
+        title: "JS 인터렉션 코드는 기능단위로 파일을 생성하여 관리",
         lead: "<code>datepicker.js</code>, <code>swiper.js</code>, <code>messenger.js</code>처럼 기능단위로 파일을 분리하여 코드의 재사용성을 높이고, 유지보수가 용이하도록 구성하였습니다.",
         checklist: [
           {
@@ -681,7 +679,7 @@ export const projectDetailsData = {
       },
       {
         number: "03-2 / INTERACTION",
-        title: "디바이스 사이즈에 맞춰 GNB를 각각 다른 방식으로 제어했습니다.",
+        title: "디바이스 사이즈에 맞춰 GNB를 각각 다른 방식으로 제어",
         detailCards: [
           {
             title: "PC 메뉴",
@@ -703,7 +701,8 @@ export const projectDetailsData = {
                 label: "PC사이즈",
                 src: "/video/아이디병원피씨네비게이션.mp4",
                 ariaLabel: "PC GNB 동작 영상",
-                fallbackText: "PC GNB 동작 시연 (데스크탑 마우스오버 중메뉴 제어)",
+                fallbackText:
+                  "PC GNB 동작 시연 (데스크탑 마우스오버 중메뉴 제어)",
               },
               {
                 type: "video",
@@ -719,7 +718,7 @@ export const projectDetailsData = {
       {
         number: "04 / RESPONSIVE & ACCESSIBILITY",
         title:
-          "화면 크기와 사용 환경이 달라져도, 같은 목적의 UI를 제공하도록 점검합니다.",
+          "화면 크기와 사용 환경이 달라져도, 동일한 UI를 제공하도록 크로스브라우징 테스트",
         lead: "미디어 쿼리로 화면 구조와 요소 크기를 조정하고, 이미지 대체 텍스트와 웹 표준을 점검합니다. 크로스브라우징 과정에서 확인한 내용은 프로젝트별로 기록합니다.",
         mediaBlocks: [
           {
@@ -952,7 +951,10 @@ export const projectDetailsData = {
     period: "(2024/03/01 ~ 2024/06/28)",
     subtitle: "외국인 성형관광 사후관리 플랫폼",
     specs: [
-      { label: "· 담당 업무", value: "웹 디자인(병원 관리자, 사용자), 퍼블리싱" },
+      {
+        label: "· 담당 업무",
+        value: "웹 디자인(병원 관리자, 사용자), 퍼블리싱",
+      },
       {
         label: "· 주요 작업",
         value:
@@ -1130,7 +1132,10 @@ export const projectDetailsData = {
     subtitle: "공공기관 시스템 문의 게시판 구축",
     specs: [
       { label: "· 담당 업무", value: "웹 디자인, 퍼블리싱" },
-      { label: "· 주요 작업", value: "사용자 웹 페이지 약 6개 디자인 및 퍼블리싱" },
+      {
+        label: "· 주요 작업",
+        value: "사용자 웹 페이지 약 6개 디자인 및 퍼블리싱",
+      },
       { label: "· 참여도", value: "디자인 100%, 퍼블리싱 100%" },
       { label: "· 기술 스택", value: "html, css, js, Jquery" },
       { label: "· 디자인 툴", value: "Figma" },
@@ -1173,7 +1178,10 @@ export const projectDetailsData = {
     subtitle: "공기업 사내 신재생에너지(태양광·풍력) 발전량 예측 대시보드 구축",
     specs: [
       { label: "· 담당 업무", value: "웹 디자인, 퍼블리싱" },
-      { label: "· 주요 작업", value: "사내용 웹 페이지 약 3개 디자인 및 퍼블리싱" },
+      {
+        label: "· 주요 작업",
+        value: "사내용 웹 페이지 약 3개 디자인 및 퍼블리싱",
+      },
       { label: "· 참여도", value: "디자인 100%, 퍼블리싱 100%" },
       { label: "· 기술 스택", value: "html, css, js, Jquery" },
       { label: "· 디자인 툴", value: "Photoshop" },
@@ -1199,6 +1207,91 @@ export const projectDetailsData = {
           {
             src: "/img/port-folio__komipo-web-03.png",
             alt: "중부발전 스크린샷03",
+          },
+        ],
+      },
+    ],
+    nextLinks: [
+      { label: "대표 프로젝트 · 아이디병원", to: "/project/id" },
+      { label: "전체 프로젝트 목록으로", to: "/#projects" },
+    ],
+  },
+  chiikawa: {
+    slug: "chiikawa",
+    pageTitle: "먼작귀 포켓 일기장 프로젝트",
+    isCaseStudy: true,
+    mainImage: "/img/port-folio__chiikawa-main.png",
+    mainImageAlt: "먼작귀 포켓 일기장 메인 이미지",
+    name: "먼작귀 포켓 일기장 (WEB)",
+    period: "2026/11/21 ~ 2026/11/30",
+    subtitle: "바이브코딩을 활용한 먼작귀컨셉의 private한 포켓 일기장",
+    externalUrl: {
+      href: "https://sohee-diary.vercel.app/",
+      label: "sohee-diary.vercel.app",
+    },
+    specs: [
+      { label: "· 사용한 바이브 코딩 AI", value: "구글 스튜디오 AI" },
+      {
+        label: "· 프론트엔드",
+        value:
+          "React 19, Vite 8, Tailwind CSS v4, Motion, Web Audio API, Canvas API",
+      },
+      {
+        label: "· Auth & Cloud API",
+        value:
+          "Firebase Authentication, Google Cloud (OAuth 2.0, Google Drive API v3), LocalStorage",
+      },
+      {
+        label: "· Dev & Deploy",
+        value: "Node.js / Express (Dev Middleware), Vercel (Production SPA)",
+      },
+      {
+        label: "· 별도 백엔드 DB 없음",
+        value:
+          "서버에서 데이터를 저장하지 않고, 인증된 클라이언트가 사용자 본인의 Google Drive에 직접 읽고 쓰는 서버리스 아키텍처",
+      },
+    ],
+    comment: [
+      "바이브 코딩(구글 스튜디오 AI)를 활용하여 먼작귀 컨셉의 포켓 일기장 개인 일기장 웹을 구현하였습니다.",
+      "일기의 경우 개인적인 내용이므로 DB에 보관하기보다 자신의 구글 드라이브에 저장하는 방식으로 아이디어를 생각해냈습니다.",
+      "Firebase, google cloud를 연결하였고 무료 웹 호스팅 서비스인 Vercel에 배포하였습니다. 현재 인증된 사용자만 구글 드라이브 이용이 가능하도록 해두었습니다.",
+    ],
+    sliders: [
+      {
+        id: "mobile",
+        title: "최종 구현 결과 · 모바일 웹",
+        zoomable: true,
+        slides: [
+          {
+            src: "/img/port-folio__chiikawa-mobWeb-01.png",
+            alt: "먼작귀 포켓 일기장 스크린샷01",
+          },
+          {
+            src: "/img/port-folio__chiikawa-mobWeb-02.png",
+            alt: "먼작귀 포켓 일기장 스크린샷02",
+          },
+        ],
+      },
+      {
+        id: "desktop",
+        title: "최종 구현 결과 · 데스크탑",
+        zoomable: true,
+        slides: [
+          {
+            src: "/img/port-folio__chiikawa-pcWeb-01.png",
+            alt: "먼작귀 포켓 일기장 스크린샷01",
+          },
+          {
+            src: "/img/port-folio__chiikawa-pcWeb-02.png",
+            alt: "먼작귀 포켓 일기장 스크린샷02",
+          },
+          {
+            src: "/img/port-folio__chiikawa-pcWeb-03.png",
+            alt: "먼작귀 포켓 일기장 스크린샷03",
+          },
+          {
+            src: "/img/port-folio__chiikawa-pcWeb-04.png",
+            alt: "먼작귀 포켓 일기장 스크린샷04",
           },
         ],
       },

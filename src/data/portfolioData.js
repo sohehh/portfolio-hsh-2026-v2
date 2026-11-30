@@ -96,6 +96,15 @@ export const aboutData = {
 
 export const featuredProjects = [
   {
+    slug: "chiikawa",
+    to: "/project/chiikawa",
+    image: "/img/port-folio__chiikawa-thumb.png",
+    alt: "먼작귀 포켓 일기장 웹 화면",
+    number: "01 / WEB",
+    title: "먼작귀 포켓 일기장(바이브 코딩)",
+    description: "바이브코딩(AI)을 활용한 먼작귀컨셉의 private한 포켓 일기장",
+  },
+  {
     slug: "mdem",
     to: "/project/mdem",
     image: "/img/port-folio__mdem-thumb.png",
@@ -103,15 +112,6 @@ export const featuredProjects = [
     number: "01 / GLOBAL WEB",
     title: "메종드엠 의원",
     description: "글로벌 예약 시스템과 다국어 반응형 웹",
-  },
-  {
-    slug: "motionup",
-    to: "/project/motionup",
-    image: "/img/port-folio__motionup-thumb.png",
-    alt: "모션업 서비스 화면",
-    number: "02 / WEB",
-    title: "모션업",
-    description: "사용자·강사 환경을 나눈 수영 강좌 플랫폼",
   },
   {
     slug: "id",
@@ -207,5 +207,18 @@ export const publicProjects = [
     caption: "중부발전",
     type: "WEB",
     summary: "신재생에너지 태양광 풍력 발전량 예측 페이지 구축",
+  },
+];
+
+export const sideProjects = [
+  {
+    slug: "chiikawa",
+    to: "/project/chiikawa",
+    title: "먼작귀 포켓 일기장",
+    image: "/img/port-folio__chiikawa-thumb.png",
+    alt: "먼작귀포켓일기장",
+    caption: "먼작귀포켓일기장",
+    type: "WEB",
+    summary: "먼작귀 포켓 일기장 바이브 코딩",
   },
 ];
