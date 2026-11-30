@@ -17,7 +17,8 @@
 .hero__bg {
   position: absolute;
   inset: -12% 0;
-  background: url("img/hero-bg.png") no-repeat center center;
+  background: url("${import.meta.env.BASE_URL}img/hero-bg.png") no-repeat center
+    center;
   background-size: cover;
   will-change: transform;
   pointer-events: none;
@@ -100,7 +101,7 @@
 .hero__info-link::after {
   content: "";
   display: block;
-  background-image: url("img/ico-arrow--gray.svg");
+  background-image: url("${import.meta.env.BASE_URL}img/ico-arrow--gray.svg");
   background-repeat: no-repeat;
   background-position: center center;
   background-size: 22.4px 22px;
