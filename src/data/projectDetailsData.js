@@ -3,7 +3,7 @@ export const projectDetailsData = {
     slug: "mdem",
     pageTitle: "한소희 | 메종드엠 대표 프로젝트",
     isCaseStudy: true,
-    mainImage: "/img/port-folio__mdem-main.png",
+    mainImage: "img/port-folio__mdem-main.png",
     mainImageAlt: "메종드엠 의원 메인 화면",
     name: "메종드엠 의원 (WEB)",
     period: "2025.06.11 — 2026.02.19",
@@ -197,11 +197,11 @@ export const projectDetailsData = {
         title: "최종 구현 결과 · 모바일",
         slides: [
           {
-            src: "/img/port-folio__mdem-mobile-01.png",
+            src: "img/port-folio__mdem-mobile-01.png",
             alt: "메종드엠 모바일 구현 화면 01",
           },
           {
-            src: "/img/port-folio__mdem-mobile-02.png",
+            src: "img/port-folio__mdem-mobile-02.png",
             alt: "메종드엠 모바일 구현 화면 02",
           },
         ],
@@ -211,35 +211,35 @@ export const projectDetailsData = {
         title: "최종 구현 결과 · 데스크탑",
         slides: [
           {
-            src: "/img/port-folio__mdem-cust-web-01.png",
+            src: "img/port-folio__mdem-cust-web-01.png",
             alt: "메종드엠 데스크탑 구현 화면 01",
           },
           {
-            src: "/img/port-folio__mdem-cust-web-02.png",
+            src: "img/port-folio__mdem-cust-web-02.png",
             alt: "메종드엠 데스크탑 구현 화면 02",
           },
           {
-            src: "/img/port-folio__mdem-cust-web-03.png",
+            src: "img/port-folio__mdem-cust-web-03.png",
             alt: "메종드엠 데스크탑 구현 화면 03",
           },
           {
-            src: "/img/port-folio__mdem-cust-web-04.png",
+            src: "img/port-folio__mdem-cust-web-04.png",
             alt: "메종드엠 데스크탑 구현 화면 04",
           },
           {
-            src: "/img/port-folio__mdem-cust-web-05.png",
+            src: "img/port-folio__mdem-cust-web-05.png",
             alt: "메종드엠 데스크탑 구현 화면 05",
           },
           {
-            src: "/img/port-folio__mdem-cust-web-06.png",
+            src: "img/port-folio__mdem-cust-web-06.png",
             alt: "메종드엠 데스크탑 구현 화면 06",
           },
           {
-            src: "/img/port-folio__mdem-cust-web-07.png",
+            src: "img/port-folio__mdem-cust-web-07.png",
             alt: "메종드엠 데스크탑 구현 화면 07",
           },
           {
-            src: "/img/port-folio__mdem-cust-web-08.png",
+            src: "img/port-folio__mdem-cust-web-08.png",
             alt: "메종드엠 데스크탑 구현 화면 08",
           },
         ],
@@ -249,51 +249,51 @@ export const projectDetailsData = {
         title: "최종 구현 결과 · 메인 배너",
         slides: [
           {
-            src: "/img/port-folio__mdem-banner-10-eng.png",
+            src: "img/port-folio__mdem-banner-10-eng.png",
             alt: "메종드엠 영문 배너",
           },
           {
-            src: "/img/port-folio__mdem-banner-10-kor.png",
+            src: "img/port-folio__mdem-banner-10-kor.png",
             alt: "메종드엠 국문 배너",
           },
           {
-            src: "/img/port-folio__mdem-banner-12-eng.png",
+            src: "img/port-folio__mdem-banner-12-eng.png",
             alt: "메종드엠 영문 배너",
           },
           {
-            src: "/img/port-folio__mdem-banner-12-kor.png",
+            src: "img/port-folio__mdem-banner-12-kor.png",
             alt: "메종드엠 국문 배너",
           },
           {
-            src: "/img/port-folio__mdem-banner-density-eng.png",
+            src: "img/port-folio__mdem-banner-density-eng.png",
             alt: "메종드엠 영문 배너",
           },
           {
-            src: "/img/port-folio__mdem-banner-density-kor.png",
+            src: "img/port-folio__mdem-banner-density-kor.png",
             alt: "메종드엠 국문 배너",
           },
           {
-            src: "/img/port-folio__mdem-banner-membership-eng.png",
+            src: "img/port-folio__mdem-banner-membership-eng.png",
             alt: "메종드엠 영문 배너",
           },
           {
-            src: "/img/port-folio__mdem-banner-membership-kor.png",
+            src: "img/port-folio__mdem-banner-membership-kor.png",
             alt: "메종드엠 국문 배너",
           },
           {
-            src: "/img/port-folio__mdem-banner-pre-eng.png",
+            src: "img/port-folio__mdem-banner-pre-eng.png",
             alt: "메종드엠 영문 배너",
           },
           {
-            src: "/img/port-folio__mdem-banner-pre-kor.png",
+            src: "img/port-folio__mdem-banner-pre-kor.png",
             alt: "메종드엠 국문 배너",
           },
           {
-            src: "/img/port-folio__mdem-banner-year-eng.png",
+            src: "img/port-folio__mdem-banner-year-eng.png",
             alt: "메종드엠 영문 배너",
           },
           {
-            src: "/img/port-folio__mdem-banner-year-kor.png",
+            src: "img/port-folio__mdem-banner-year-kor.png",
             alt: "메종드엠 국문 배너",
           },
         ],
@@ -319,7 +319,7 @@ export const projectDetailsData = {
     slug: "motionup",
     pageTitle: "한소희 | 모션업 대표 프로젝트",
     isCaseStudy: true,
-    mainImage: "/img/port-folio__motionup-main.png",
+    mainImage: "img/port-folio__motionup-main.png",
     mainImageAlt: "모션업 메인 화면",
     name: "모션업 (WEB)",
     period: "2025.07.08 — 2025.12.01",
@@ -505,11 +505,11 @@ export const projectDetailsData = {
         title: "최종 구현 결과 · 사용자 모바일 화면",
         slides: [
           {
-            src: "/img/port-folio__motionup-cust-mobile-01.png",
+            src: "img/port-folio__motionup-cust-mobile-01.png",
             alt: "모션업 사용자 모바일 구현 화면 01",
           },
           {
-            src: "/img/port-folio__motionup-cust-mobile-02.png",
+            src: "img/port-folio__motionup-cust-mobile-02.png",
             alt: "모션업 사용자 모바일 구현 화면 02",
           },
         ],
@@ -519,11 +519,11 @@ export const projectDetailsData = {
         title: "최종 구현 결과 · 강사 모바일 화면",
         slides: [
           {
-            src: "/img/port-folio__motionup-coach-mobile-01.png",
+            src: "img/port-folio__motionup-coach-mobile-01.png",
             alt: "모션업 강사 모바일 구현 화면 01",
           },
           {
-            src: "/img/port-folio__motionup-coach-mobile-02.png",
+            src: "img/port-folio__motionup-coach-mobile-02.png",
             alt: "모션업 강사 모바일 구현 화면 02",
           },
         ],
@@ -549,7 +549,7 @@ export const projectDetailsData = {
     slug: "id",
     pageTitle: "한소희 | 아이디병원 대표 프로젝트",
     isCaseStudy: true,
-    mainImage: "/img/port-folio__id-main.png",
+    mainImage: "img/port-folio__id-main.png",
     mainImageAlt: "아이디병원 메인 화면",
     name: "아이디병원 (WEB)",
     period: "2024.08.02 — 2025.08.02",
@@ -589,13 +589,13 @@ export const projectDetailsData = {
               {
                 type: "image",
                 label: "퍼블리싱 시안 세분화 하기 전",
-                src: "/img/port-folio__id-desc-01.png",
+                src: "img/port-folio__id-desc-01.png",
                 alt: "아이디병원 예약페이지 시안 퍼블리싱 세분화 하기 전",
               },
               {
                 type: "image",
                 label: "시안을 블록 단위로 세분화 작업 후",
-                src: "/img/port-folio__id-desc-02.png",
+                src: "img/port-folio__id-desc-02.png",
                 alt: "아이디병원 예약페이지 블록 단위로 세분화 작업 후",
               },
             ],
@@ -606,7 +606,7 @@ export const projectDetailsData = {
               {
                 type: "image",
                 label: "시멘틱 태그 ul 사용",
-                src: "/img/port-folio__id-desc-03.png",
+                src: "img/port-folio__id-desc-03.png",
                 alt: "아이디병원 예약페이지 시술 카테고리 UI와 태그 작업",
               },
             ],
@@ -617,7 +617,7 @@ export const projectDetailsData = {
               {
                 type: "image",
                 label: "시멘틱 태그 ul 사용",
-                src: "/img/port-folio__id-desc-04.png",
+                src: "img/port-folio__id-desc-04.png",
                 alt: "아이디병원 예약페이지 시술 항목 UI와 태그 작업",
               },
             ],
@@ -646,7 +646,7 @@ export const projectDetailsData = {
               {
                 type: "image",
                 label: "서로 다른 페이지에서 재사용중인 클래스명과 SCSS파일",
-                src: "/img/port-folio__id-desc-05.png",
+                src: "img/port-folio__id-desc-05.png",
                 alt: "서로 다른 페이지에서 동일한 클래스명과 scss파일 사용",
               },
             ],
@@ -670,7 +670,7 @@ export const projectDetailsData = {
               {
                 type: "image",
                 label: "재사용을 위해 함수로 작성한 코드",
-                src: "/img/port-folio__id-desc-re.png",
+                src: "img/port-folio__id-desc-re.png",
                 alt: "함수로 작성한 js 코드",
               },
             ],
@@ -727,7 +727,7 @@ export const projectDetailsData = {
               {
                 type: "image",
                 label: "반응형 PC사이즈",
-                src: "/img/port-folio__id-desc-pc.png",
+                src: "img/port-folio__id-desc-pc.png",
                 alt: "아이디병원 메인페이지 PC사이즈",
               },
             ],
@@ -738,7 +738,7 @@ export const projectDetailsData = {
               {
                 type: "image",
                 label: "반응형 TAB과 MOBILE사이즈",
-                src: "/img/port-folio__id-desc-tabMob.png",
+                src: "img/port-folio__id-desc-tabMob.png",
                 alt: "아이디병원 메인페이지 TAB, MOBILE사이즈",
               },
             ],
@@ -749,7 +749,7 @@ export const projectDetailsData = {
               {
                 type: "image",
                 label: "이미지 대체텍스트 적용",
-                src: "/img/port-folio__id-desc-alt.png",
+                src: "img/port-folio__id-desc-alt.png",
                 alt: "대체텍스트 적용",
               },
             ],
@@ -764,11 +764,11 @@ export const projectDetailsData = {
         zoomable: true,
         slides: [
           {
-            src: "/img/port-folio__id-mobile-01.png",
+            src: "img/port-folio__id-mobile-01.png",
             alt: "아이디병원 모바일 구현 화면 01",
           },
           {
-            src: "/img/port-folio__id-mobile-02.png",
+            src: "img/port-folio__id-mobile-02.png",
             alt: "아이디병원 모바일 구현 화면 02",
           },
         ],
@@ -779,35 +779,35 @@ export const projectDetailsData = {
         zoomable: true,
         slides: [
           {
-            src: "/img/port-folio__id-cust-web-01.png",
+            src: "img/port-folio__id-cust-web-01.png",
             alt: "아이디병원 데스크탑 구현 화면 01",
           },
           {
-            src: "/img/port-folio__id-cust-web-02.png",
+            src: "img/port-folio__id-cust-web-02.png",
             alt: "아이디병원 데스크탑 구현 화면 02",
           },
           {
-            src: "/img/port-folio__id-cust-web-03.png",
+            src: "img/port-folio__id-cust-web-03.png",
             alt: "아이디병원 데스크탑 구현 화면 03",
           },
           {
-            src: "/img/port-folio__id-cust-web-04.png",
+            src: "img/port-folio__id-cust-web-04.png",
             alt: "아이디병원 데스크탑 구현 화면 04",
           },
           {
-            src: "/img/port-folio__id-cust-web-05.png",
+            src: "img/port-folio__id-cust-web-05.png",
             alt: "아이디병원 데스크탑 구현 화면 05",
           },
           {
-            src: "/img/port-folio__id-cust-web-06.png",
+            src: "img/port-folio__id-cust-web-06.png",
             alt: "아이디병원 데스크탑 구현 화면 06",
           },
           {
-            src: "/img/port-folio__id-cust-web-07.png",
+            src: "img/port-folio__id-cust-web-07.png",
             alt: "아이디병원 데스크탑 구현 화면 07",
           },
           {
-            src: "/img/port-folio__id-cust-web-08.png",
+            src: "img/port-folio__id-cust-web-08.png",
             alt: "아이디병원 데스크탑 구현 화면 08",
           },
         ],
@@ -819,7 +819,7 @@ export const projectDetailsData = {
         subHeading: "기능에 맞춘 태그 개선",
         body: "jQuery UI Datepicker가 생성하는 월 이동 링크를 분석해, 페이지 이동이 아닌 제어 기능에 맞게 <code>button</code> 요소로 수정했습니다. 기존 클래스와 동작은 유지했습니다.",
         image: {
-          src: "/img/아이디병원-제이쿼리button태그.png",
+          src: "img/아이디병원-제이쿼리button태그.png",
           alt: "Datepicker의 월 이동 요소를 button 태그로 개선한 코드",
         },
       },
@@ -839,7 +839,7 @@ export const projectDetailsData = {
     slug: "righthand",
     pageTitle: "오른손 프로젝트",
     isCaseStudy: false,
-    mainImage: "/img/port-folio__righthand-main.png",
+    mainImage: "img/port-folio__righthand-main.png",
     mainImageAlt: "오른손 메인 이미지",
     name: "오른손 (APP, WEB)",
     period: "(2023/02/08 ~ 2023/07/31)",
@@ -867,23 +867,23 @@ export const projectDetailsData = {
         zoomable: true,
         slides: [
           {
-            src: "/img/port-folio__righthand-app-01.png",
+            src: "img/port-folio__righthand-app-01.png",
             alt: "오른손 앱 스크린샷01",
           },
           {
-            src: "/img/port-folio__righthand-app-02.png",
+            src: "img/port-folio__righthand-app-02.png",
             alt: "오른손 앱 스크린샷02",
           },
           {
-            src: "/img/port-folio__righthand-app-03.png",
+            src: "img/port-folio__righthand-app-03.png",
             alt: "오른손 앱 스크린샷03",
           },
           {
-            src: "/img/port-folio__righthand-app-04.png",
+            src: "img/port-folio__righthand-app-04.png",
             alt: "오른손 앱 스크린샷04",
           },
           {
-            src: "/img/port-folio__righthand-app-05.png",
+            src: "img/port-folio__righthand-app-05.png",
             alt: "오른손 앱 스크린샷05",
           },
         ],
@@ -894,23 +894,23 @@ export const projectDetailsData = {
         zoomable: true,
         slides: [
           {
-            src: "/img/port-folio__righthand-web-01.png",
+            src: "img/port-folio__righthand-web-01.png",
             alt: "오른손 웹 스크린샷01",
           },
           {
-            src: "/img/port-folio__righthand-web-02.png",
+            src: "img/port-folio__righthand-web-02.png",
             alt: "오른손 웹 스크린샷02",
           },
           {
-            src: "/img/port-folio__righthand-web-03.png",
+            src: "img/port-folio__righthand-web-03.png",
             alt: "오른손 웹 스크린샷03",
           },
           {
-            src: "/img/port-folio__righthand-web-04.png",
+            src: "img/port-folio__righthand-web-04.png",
             alt: "오른손 웹 스크린샷04",
           },
           {
-            src: "/img/port-folio__righthand-web-05.png",
+            src: "img/port-folio__righthand-web-05.png",
             alt: "오른손 웹 스크린샷05",
           },
         ],
@@ -921,15 +921,15 @@ export const projectDetailsData = {
         zoomable: true,
         slides: [
           {
-            src: "/img/port-folio__righthand-screen-01.png",
+            src: "img/port-folio__righthand-screen-01.png",
             alt: "오른손 앱 등록 스크린샷01",
           },
           {
-            src: "/img/port-folio__righthand-screen-02.png",
+            src: "img/port-folio__righthand-screen-02.png",
             alt: "오른손 앱 등록 스크린샷02",
           },
           {
-            src: "/img/port-folio__righthand-screen-03.png",
+            src: "img/port-folio__righthand-screen-03.png",
             alt: "오른손 앱 등록 스크린샷03",
           },
         ],
@@ -945,7 +945,7 @@ export const projectDetailsData = {
     slug: "carehospi",
     pageTitle: "CAREHOSPI 프로젝트",
     isCaseStudy: false,
-    mainImage: "/img/port-folio__carehospi-main.png",
+    mainImage: "img/port-folio__carehospi-main.png",
     mainImageAlt: "케어호스피 메인 이미지",
     name: "CARE HOSPI (Solution, WEB)",
     period: "(2024/03/01 ~ 2024/06/28)",
@@ -976,19 +976,19 @@ export const projectDetailsData = {
         zoomable: true,
         slides: [
           {
-            src: "/img/port-folio__carehospi-mobile-01.png",
+            src: "img/port-folio__carehospi-mobile-01.png",
             alt: "케어호스피 모바일 웹 스크린샷01",
           },
           {
-            src: "/img/port-folio__carehospi-mobile-02.png",
+            src: "img/port-folio__carehospi-mobile-02.png",
             alt: "케어호스피 모바일 웹 스크린샷02",
           },
           {
-            src: "/img/port-folio__carehospi-mobile-03.png",
+            src: "img/port-folio__carehospi-mobile-03.png",
             alt: "케어호스피 모바일 웹 스크린샷03",
           },
           {
-            src: "/img/port-folio__carehospi-mobile-04.png",
+            src: "img/port-folio__carehospi-mobile-04.png",
             alt: "케어호스피 모바일 웹 스크린샷04",
           },
         ],
@@ -999,35 +999,35 @@ export const projectDetailsData = {
         zoomable: true,
         slides: [
           {
-            src: "/img/port-folio__carehospi-web-01.png",
+            src: "img/port-folio__carehospi-web-01.png",
             alt: "케어호스피 어드민 웹 스크린샷01",
           },
           {
-            src: "/img/port-folio__carehospi-web-02.png",
+            src: "img/port-folio__carehospi-web-02.png",
             alt: "케어호스피 어드민 웹 스크린샷02",
           },
           {
-            src: "/img/port-folio__carehospi-web-03.png",
+            src: "img/port-folio__carehospi-web-03.png",
             alt: "케어호스피 어드민 웹 스크린샷03",
           },
           {
-            src: "/img/port-folio__carehospi-web-04.png",
+            src: "img/port-folio__carehospi-web-04.png",
             alt: "케어호스피 어드민 웹 스크린샷04",
           },
           {
-            src: "/img/port-folio__carehospi-web-05.png",
+            src: "img/port-folio__carehospi-web-05.png",
             alt: "케어호스피 어드민 웹 스크린샷05",
           },
           {
-            src: "/img/port-folio__carehospi-web-06.png",
+            src: "img/port-folio__carehospi-web-06.png",
             alt: "케어호스피 어드민 웹 스크린샷06",
           },
           {
-            src: "/img/port-folio__carehospi-web-07.png",
+            src: "img/port-folio__carehospi-web-07.png",
             alt: "케어호스피 어드민 웹 스크린샷07",
           },
           {
-            src: "/img/port-folio__carehospi-web-08.png",
+            src: "img/port-folio__carehospi-web-08.png",
             alt: "케어호스피 어드민 웹 스크린샷08",
           },
         ],
@@ -1043,7 +1043,7 @@ export const projectDetailsData = {
     slug: "blingtalk",
     pageTitle: "Blingtalk 프로젝트",
     isCaseStudy: false,
-    mainImage: "/img/port-folio__blingtalk-main.png",
+    mainImage: "img/port-folio__blingtalk-main.png",
     mainImageAlt: "블링톡 메인 이미지",
     name: "블링톡 (Solution, WEB, APP)",
     period: "(2024/01/01 ~ 2024/07/31)",
@@ -1070,19 +1070,19 @@ export const projectDetailsData = {
         zoomable: true,
         slides: [
           {
-            src: "/img/port-folio__blingtalk-app-01.png",
+            src: "img/port-folio__blingtalk-app-01.png",
             alt: "블링톡 앱 스크린샷01",
           },
           {
-            src: "/img/port-folio__blingtalk-app-02.png",
+            src: "img/port-folio__blingtalk-app-02.png",
             alt: "블링톡 앱 스크린샷02",
           },
           {
-            src: "/img/port-folio__blingtalk-app-03.png",
+            src: "img/port-folio__blingtalk-app-03.png",
             alt: "블링톡 앱 스크린샷03",
           },
           {
-            src: "/img/port-folio__blingtalk-app-04.png",
+            src: "img/port-folio__blingtalk-app-04.png",
             alt: "블링톡 앱 스크린샷04",
           },
         ],
@@ -1093,23 +1093,23 @@ export const projectDetailsData = {
         zoomable: true,
         slides: [
           {
-            src: "/img/port-folio__blingtalk-web-01.png",
+            src: "img/port-folio__blingtalk-web-01.png",
             alt: "블링톡 어드민 웹 스크린샷01",
           },
           {
-            src: "/img/port-folio__blingtalk-web-02.png",
+            src: "img/port-folio__blingtalk-web-02.png",
             alt: "블링톡 어드민 웹 스크린샷02",
           },
           {
-            src: "/img/port-folio__blingtalk-web-03.png",
+            src: "img/port-folio__blingtalk-web-03.png",
             alt: "블링톡 어드민 웹 스크린샷03",
           },
           {
-            src: "/img/port-folio__blingtalk-web-04.png",
+            src: "img/port-folio__blingtalk-web-04.png",
             alt: "블링톡 어드민 웹 스크린샷04",
           },
           {
-            src: "/img/port-folio__blingtalk-web-05.png",
+            src: "img/port-folio__blingtalk-web-05.png",
             alt: "블링톡 어드민 웹 스크린샷05",
           },
         ],
@@ -1125,7 +1125,7 @@ export const projectDetailsData = {
     slug: "energy",
     pageTitle: "에너지공단 프로젝트",
     isCaseStudy: false,
-    mainImage: "/img/port-folio__energy-main.png",
+    mainImage: "img/port-folio__energy-main.png",
     mainImageAlt: "에너지공단 메인 이미지",
     name: "에너지공단 (WEB)",
     period: "(2025/02/11 ~ 2025/03/12)",
@@ -1151,11 +1151,11 @@ export const projectDetailsData = {
         zoomable: true,
         slides: [
           {
-            src: "/img/port-folio__energy-web-01.png",
+            src: "img/port-folio__energy-web-01.png",
             alt: "에너지공단 스크린샷01",
           },
           {
-            src: "/img/port-folio__energy-web-02.png",
+            src: "img/port-folio__energy-web-02.png",
             alt: "에너지공단 스크린샷02",
           },
         ],
@@ -1171,7 +1171,7 @@ export const projectDetailsData = {
     slug: "komipo",
     pageTitle: "중부발전 프로젝트",
     isCaseStudy: false,
-    mainImage: "/img/port-folio__komipo-main.png",
+    mainImage: "img/port-folio__komipo-main.png",
     mainImageAlt: "중부발전 메인 이미지",
     name: "중부발전 (WEB)",
     period: "(2023/02/08 ~ 2023/06/30)",
@@ -1197,15 +1197,15 @@ export const projectDetailsData = {
         zoomable: true,
         slides: [
           {
-            src: "/img/port-folio__komipo-web-01.png",
+            src: "img/port-folio__komipo-web-01.png",
             alt: "중부발전 스크린샷01",
           },
           {
-            src: "/img/port-folio__komipo-web-02.png",
+            src: "img/port-folio__komipo-web-02.png",
             alt: "중부발전 스크린샷02",
           },
           {
-            src: "/img/port-folio__komipo-web-03.png",
+            src: "img/port-folio__komipo-web-03.png",
             alt: "중부발전 스크린샷03",
           },
         ],
@@ -1220,7 +1220,7 @@ export const projectDetailsData = {
     slug: "chiikawa",
     pageTitle: "먼작귀 포켓 일기장 프로젝트",
     isCaseStudy: true,
-    mainImage: "/img/port-folio__chiikawa-main.png",
+    mainImage: "img/port-folio__chiikawa-main.png",
     mainImageAlt: "먼작귀 포켓 일기장 메인 이미지",
     name: "먼작귀 포켓 일기장 (WEB)",
     period: "2026/11/21 ~ 2026/11/30",
@@ -1263,11 +1263,11 @@ export const projectDetailsData = {
         zoomable: true,
         slides: [
           {
-            src: "/img/port-folio__chiikawa-mobWeb-01.png",
+            src: "img/port-folio__chiikawa-mobWeb-01.png",
             alt: "먼작귀 포켓 일기장 스크린샷01",
           },
           {
-            src: "/img/port-folio__chiikawa-mobWeb-02.png",
+            src: "img/port-folio__chiikawa-mobWeb-02.png",
             alt: "먼작귀 포켓 일기장 스크린샷02",
           },
         ],
@@ -1278,19 +1278,19 @@ export const projectDetailsData = {
         zoomable: true,
         slides: [
           {
-            src: "/img/port-folio__chiikawa-pcWeb-01.png",
+            src: "img/port-folio__chiikawa-pcWeb-01.png",
             alt: "먼작귀 포켓 일기장 스크린샷01",
           },
           {
-            src: "/img/port-folio__chiikawa-pcWeb-02.png",
+            src: "img/port-folio__chiikawa-pcWeb-02.png",
             alt: "먼작귀 포켓 일기장 스크린샷02",
           },
           {
-            src: "/img/port-folio__chiikawa-pcWeb-03.png",
+            src: "img/port-folio__chiikawa-pcWeb-03.png",
             alt: "먼작귀 포켓 일기장 스크린샷03",
           },
           {
-            src: "/img/port-folio__chiikawa-pcWeb-04.png",
+            src: "img/port-folio__chiikawa-pcWeb-04.png",
             alt: "먼작귀 포켓 일기장 스크린샷04",
           },
         ],
