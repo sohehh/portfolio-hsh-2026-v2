@@ -12,7 +12,7 @@ export default function PublishingCasesPage() {
     window.scrollTo(0, 0);
 
     const prefersReducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)"
+      "(prefers-reduced-motion: reduce)",
     ).matches;
     if (prefersReducedMotion) return;
 
@@ -161,7 +161,7 @@ export default function PublishingCasesPage() {
             있습니다.
           </p>
           <MagneticButton strength={0.2}>
-            <Link className="fs-24 fw-700" to="/project/id">
+            <Link className="fs-24 fw-700" to="/project/mdem">
               대표 프로젝트 상세 보기 →
             </Link>
           </MagneticButton>

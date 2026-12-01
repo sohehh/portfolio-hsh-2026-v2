@@ -459,8 +459,8 @@ export default function HomePage() {
           <header className="portfolio-routes__header">
             <p className="gray-01 fs-24 fw-700 ff-pre">{"/* Go deeper */"}</p>
             <h2 id="routes-title" className="fs-40 fw-800">
-              회사의 대표 프로젝트부터 AI 활용(바이브코딩) 프로젝트를
-              소개합니다.
+              회사에서 작업한 대표 프로젝트부터 AI 활용(바이브코딩) 개인
+              프로젝트를 소개합니다.
             </h2>
           </header>
 

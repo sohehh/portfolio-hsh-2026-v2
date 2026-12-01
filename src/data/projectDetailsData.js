@@ -47,16 +47,16 @@ export const projectDetailsData = {
             layout: "two",
             items: [
               {
-                type: "placeholder",
-                label: "IMAGE 01",
-                description:
-                  "이 부분은 시안을 보고 화면을 어떻게 1차 그룹화했는지 이미지와 함께 채워 넣으세요.",
+                type: "image",
+                label: "퍼블리싱 시안 세분화 하기 전",
+                src: `${import.meta.env.BASE_URL}img/port-folio__mdem-desc-01.png`,
+                alt: "메종드엠의원 예약페이지 시안 퍼블리싱 세분화 하기 전",
               },
               {
-                type: "placeholder",
-                label: "IMAGE 02",
-                description:
-                  "이 부분은 반복 영역과 공통 UI를 어떻게 나눴는지 이미지와 함께 채워 넣으세요.",
+                type: "image",
+                label: "시안을 블록 단위로 세분화 작업 후",
+                src: `${import.meta.env.BASE_URL}img/port-folio__mdem-desc-02.png`,
+                alt: "메종드엠의원 예약페이지 블록 단위로 세분화 작업 후",
               },
             ],
           },
@@ -64,10 +64,10 @@ export const projectDetailsData = {
             layout: "one",
             items: [
               {
-                type: "placeholder",
-                label: "IMAGE 03",
-                description:
-                  "이 부분은 그룹화한 뒤 선택한 시맨틱 태그와 일반 태그의 이유를 채워 넣으세요.",
+                type: "image",
+                label: "시멘틱 태그 header, main, footer 사용",
+                src: `${import.meta.env.BASE_URL}img/port-folio__mdem-desc-03.png`,
+                alt: "메종드엠의원 예약페이지 UI와 시멘틱 태그 작업",
               },
             ],
           },
@@ -94,10 +94,10 @@ export const projectDetailsData = {
             layout: "one",
             items: [
               {
-                type: "placeholder",
-                label: "IMAGE 04",
-                description:
-                  "이 부분은 재사용한 클래스 또는 BEM 네이밍 사례 이미지를 채워 넣으세요.",
+                type: "image",
+                label: "각기 다른 페이지에서 재사용중인 클래스명과 SCSS파일",
+                src: `${import.meta.env.BASE_URL}img/port-folio__mdem-desc-04.png`,
+                alt: "각기 다른 페이지에서 재사용중인 클래스명과 SCSS파일",
               },
             ],
           },
@@ -105,75 +105,42 @@ export const projectDetailsData = {
       },
       {
         number: "03 / INTERACTION & CUSTOM UI",
-        title:
-          "이벤트 바인딩과 기능 로직을 나누어, 동작도 유지보수할 수 있게 만듭니다.",
-        lead: "여러 페이지에서 쓰이거나 다시 쓰일 가능성이 있는 UI는 같은 역할의 클래스명을 유지하고, 외부 JavaScript 파일에서 동작을 관리합니다.",
+        title: "JS 인터렉션 코드는 기능단위로 파일을 생성하여 관리",
+        lead: "<code>modal-action.js</code>, <code>swiper-action.js</code>, <code>custom-ui-action.js</code>처럼 기능단위로 파일을 분리하여 코드의 재사용성을 높이고, 유지보수가 용이하도록 구성하였습니다.",
         checklist: [
           {
             num: "01",
-            text: "공통으로 쓰이는 UI는 역할이 드러나는 동일한 클래스명으로 연결합니다.",
-          },
-          {
-            num: "02",
-            text: "이벤트 바인딩 대상에는 <code>js-</code> 접두사를 사용해 스타일 클래스와 구분합니다.",
-          },
-          {
-            num: "03",
-            text: "이벤트 처리와 기능 로직을 함수로 분리해 독립성과 재사용성을 높입니다.",
+            text: "재사용이 높은 코드는 함수로 만들어 호출하는 형태로 구현합니다.",
           },
         ],
         mediaBlocks: [
           {
-            layout: "two",
+            layout: "one",
             items: [
               {
-                type: "placeholder",
-                label: "IMAGE 05",
-                description:
-                  "이 부분은 여러 페이지에서 공통으로 쓴 UI와 클래스명 사례를 채워 넣으세요.",
-              },
-              {
-                type: "placeholder",
-                label: "IMAGE 06",
-                description:
-                  "이 부분은 <code>js-</code> 접두사로 이벤트 대상을 구분한 사례를 채워 넣으세요.",
-              },
-              {
-                type: "placeholder",
-                label: "IMAGE 07",
-                description:
-                  "이 부분은 이벤트 처리와 함수 로직을 분리한 JavaScript 사례를 채워 넣으세요.",
+                type: "image",
+                label: "재사용을 위해 함수로 작성한 코드",
+                src: `${import.meta.env.BASE_URL}img/port-folio__mdem-desc-05.png`,
+                alt: "함수로 작성한 JS 코드",
               },
             ],
           },
         ],
       },
       {
-        number: "04 / RESPONSIVE & ACCESSIBILITY",
+        number: "04 / RESPONSIVE & CROSS-BROWSING",
         title:
-          "화면 크기와 사용 환경이 달라져도, 같은 목적의 UI를 제공하도록 점검합니다.",
-        lead: "미디어 쿼리로 화면 구조와 요소 크기를 조정하고, 이미지 대체 텍스트와 웹 표준을 점검합니다. 크로스브라우징 과정에서 확인한 내용은 프로젝트별로 기록합니다.",
+          "적응형이 아닌 반응형 레이아웃으로 PC·태블릿·모바일 화면을 구현하고 크로스브라우징 테스트를 진행",
+        lead: "단일 화면이 해상도별로 자연스럽게 변하도록 미디어 쿼리로 구조와 요소 크기를 조정했습니다. PC·태블릿·모바일별 화면을 확인하고 크로스브라우징 테스트로 브라우저 간 차이나 이슈를 시안 의도에 맞춰 수정했습니다.",
         mediaBlocks: [
           {
-            layout: "two",
+            layout: "one",
             items: [
               {
-                type: "placeholder",
-                label: "IMAGE 08",
-                description:
-                  "이 부분은 노트북 또는 태블릿 가로 화면의 반응형 비교 이미지를 넣으세요.",
-              },
-              {
-                type: "placeholder",
-                label: "IMAGE 09",
-                description:
-                  "이 부분은 태블릿 세로 또는 모바일 가로 화면의 반응형 비교 이미지를 넣으세요.",
-              },
-              {
-                type: "placeholder",
-                label: "IMAGE 10",
-                description:
-                  "이 부분은 모바일 세로 화면의 반응형 비교 이미지를 넣으세요.",
+                type: "image",
+                label: "반응형 PC사이즈",
+                src: `${import.meta.env.BASE_URL}img/port-folio__mdem-desc-pc.png`,
+                description: "메종드엠의원 메인페이지 PC사이즈",
               },
             ],
           },
@@ -181,10 +148,10 @@ export const projectDetailsData = {
             layout: "one",
             items: [
               {
-                type: "placeholder",
-                label: "IMAGE 11",
-                description:
-                  "이 부분은 alt 텍스트·웹 표준·브라우저 확인 사례를 채워 넣으세요.",
+                type: "image",
+                label: "반응형 TAB과 MOBILE사이즈",
+                src: `${import.meta.env.BASE_URL}img/port-folio__mdem-desc-tabMob.png`,
+                description: "메종드엠의원 메인페이지 TAB, MOBILE사이즈",
               },
             ],
           },
@@ -645,9 +612,9 @@ export const projectDetailsData = {
             items: [
               {
                 type: "image",
-                label: "서로 다른 페이지에서 재사용중인 클래스명과 SCSS파일",
+                label: "각기 다른 페이지에서 재사용중인 클래스명과 SCSS파일",
                 src: `${import.meta.env.BASE_URL}img/port-folio__id-desc-05.png`,
-                alt: "서로 다른 페이지에서 동일한 클래스명과 scss파일 사용",
+                alt: "각기 다른 페이지에서 동일한 클래스명과 scss파일 사용",
               },
             ],
           },
@@ -716,10 +683,10 @@ export const projectDetailsData = {
         ],
       },
       {
-        number: "04 / RESPONSIVE & ACCESSIBILITY",
+        number: "04 / RESPONSIVE & CROSS-BROWSING",
         title:
-          "화면 크기와 사용 환경이 달라져도, 동일한 UI를 제공하도록 크로스브라우징 테스트",
-        lead: "미디어 쿼리로 화면 구조와 요소 크기를 조정하고, 이미지 대체 텍스트와 웹 표준을 점검합니다. 크로스브라우징 과정에서 확인한 내용은 프로젝트별로 기록합니다.",
+          "적응형이 아닌 반응형 레이아웃으로 PC·태블릿·모바일 화면을 구현하고 크로스브라우징 테스트를 진행",
+        lead: "단일 화면이 해상도별로 자연스럽게 변하도록 미디어 쿼리로 구조와 요소 크기를 조정했습니다. PC·태블릿·모바일별 화면을 확인하고 크로스브라우징 테스트로 브라우저 간 차이나 이슈를 시안 의도에 맞춰 수정했습니다.",
         mediaBlocks: [
           {
             layout: "one",
@@ -1212,7 +1179,7 @@ export const projectDetailsData = {
       },
     ],
     nextLinks: [
-      { label: "대표 프로젝트 · 아이디병원", to: "/project/id" },
+      { label: "대표 프로젝트 · 메종드엠의원", to: "/project/mdem" },
       { label: "전체 프로젝트 목록으로", to: "/#projects" },
     ],
   },
@@ -1297,7 +1264,7 @@ export const projectDetailsData = {
       },
     ],
     nextLinks: [
-      { label: "대표 프로젝트 · 아이디병원", to: "/project/id" },
+      { label: "대표 프로젝트 · 메종드엠의원", to: "/project/mdem" },
       { label: "전체 프로젝트 목록으로", to: "/#projects" },
     ],
   },
