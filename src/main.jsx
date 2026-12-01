@@ -18,6 +18,12 @@ import App from "./App.jsx";
 
 gsap.registerPlugin(ScrollTrigger);
 
+const redirect = sessionStorage.getItem("redirect");
+if (redirect) {
+  sessionStorage.removeItem("redirect");
+  window.history.replaceState(null, "", redirect);
+}
+
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     {/* <Link>와 <Route>가 어디를 기준 루트로 삼고 움직일지 결정하는 최상위 라우터 래퍼이다. 여기 한 곳에만 basename을 넣어두면 하위 컴포넌트에 있는 link와 루트가 이 기준을 전부 상속받아 동작합니다. */}
