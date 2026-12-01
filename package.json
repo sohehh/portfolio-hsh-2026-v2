@@ -8,7 +8,8 @@
     "build": "vite build",
     "preview": "vite preview --host 0.0.0.0 --port 3000",
     "start": "node server.js",
-    "lint": "eslint src"
+    "lint": "eslint src",
+    "deploy": "npm run build && powershell -Command \"Get-ChildItem -Path ..\\gh-pages-temp -Force | Where-Object { $_.Name -ne '.git' } | Remove-Item -Recurse -Force; Copy-Item -Path .\\dist\\* -Destination ..\\gh-pages-temp\\ -Recurse -Force\" && git -C ..\\gh-pages-temp add . && git -C ..\\gh-pages-temp commit -m \"deploy\" && git -C ..\\gh-pages-temp push origin gh-pages --force"
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",

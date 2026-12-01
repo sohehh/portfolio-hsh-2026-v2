@@ -699,7 +699,7 @@ export const projectDetailsData = {
               {
                 type: "video",
                 label: "PC사이즈",
-                src: "/video/아이디병원피씨네비게이션.mp4",
+                src: `${import.meta.env.BASE_URL}video/아이디병원피씨네비게이션.mp4`,
                 ariaLabel: "PC GNB 동작 영상",
                 fallbackText:
                   "PC GNB 동작 시연 (데스크탑 마우스오버 중메뉴 제어)",
@@ -707,7 +707,7 @@ export const projectDetailsData = {
               {
                 type: "video",
                 label: "Mobile사이즈",
-                src: "/video/아이디병원모바일네비게이션.mp4",
+                src: `${import.meta.env.BASE_URL}video/아이디병원모바일네비게이션.mp4`,
                 ariaLabel: "모바일 GNB 동작 영상",
                 fallbackText: "모바일 GNB 동작 시연",
               },
